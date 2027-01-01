@@ -1,7 +1,19 @@
-# Ahmed Elsawy — portfolio
+# Ahmed Elsawy — engineering portfolio
 
-Personal portfolio for cloud, DevOps, networking and infrastructure projects, hosted on GitHub Pages.
+Static personal portfolio for Ahmed Elsawy: cloud infrastructure, DevOps, Linux and networking. View it at https://ahmed-mahmoud-elsawy-sabra.github.io/.
 
-The site is a single static HTML file with embedded CSS and the existing portrait. It needs no build system or JavaScript. Open `index.html` locally or serve it with `python -m http.server 8000`.
+## Local preview
 
-Project cards link to the source repositories and describe their current validation status. Credentials and project impact figures should only be added when supported by evidence.
+```bash
+python -m http.server 8000
+```
+
+The site requires no build process or third-party script. It includes responsive layouts, keyboard-accessible navigation, and optional JavaScript project filtering.
+
+## Asset provenance
+
+- Profile portrait: cropped from Ahmed Elsawy's own LinkedIn profile image, with his authorization.
+- `assets/research-architecture.svg`: sourced unchanged from the [Kubernetes security benchmark repository](https://github.com/Ahmed-Mahmoud-Elsawy-Sabra/kubernetes-security-benchmark/blob/main/assets/layered-security.svg), under the included MIT license.
+- The Smart Meds panel is a conceptual overview of the team project's components, not a screenshot or claim of individual ownership.
+
+Project validation statuses describe the available evidence; live experiments and unverified certifications are not claimed.
